@@ -1,7 +1,7 @@
 ## _**How to make a Discord Bot**_
 *This tutorial will not go over how to assign an editable script to a bot account, that is for another day (and way to many steps).*
 
-**Step 1.** Go to the Discord Developers page and select "My Apps" (`https://discordapp.com/developers/applications/me`)
+**Step 1.** Go to the Discord Developers page and select "My Apps" (https://discordapp.com/developers/applications/me)
 
 **Step 2.** Click the "**New App**" button.
 
