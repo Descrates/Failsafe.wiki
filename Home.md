@@ -3,7 +3,19 @@
 ![destiny2_failsafe-closeup_feature](https://user-images.githubusercontent.com/22828501/33688211-79ed4e6a-da8f-11e7-9351-e1030fdd9808.jpg)
 *Descrates -* The idea of Failsafe was first conceived in October of 2017. I asked M4V3R1C8 if he'd be willing to make a Discord bot exclusively for the server I was moderating. He said yes and has been programming it ever since. Although, after about 2 months ago, we decided to part from that server and peruse Failsafe as a public app, for everyone to use. 
 
-"Failsafe" first got her name from a pole held on Discord. We had a few options to choose from, but Failsafe won by a mile.
+"Failsafe" first got her name from a pole held on Discord. We had a few options to choose from, but the name Failsafe won by a mile.
+
+## About the Developers
+*Descrates*
+I'm 16, I live in San Diego, CA., but I spend all my time on computers. I like to play Destiny 1, but Destiny 2 is terrible. I really don't know what else to put here so I'm just gonna link my stuff, probably better bio's there.
+[Twitch](https://www.twitch.tv/Descrates_)
+[Twitter](https://twitter.com/Descrates_)
+[YouTube](https://youtube.com/c/Descrates)
+[Discord Server](https://discord.gg/zr5SJWk)
+[GitHub](https://github.com/Descrates)
+
+*M4V3R1C8*
+
 
 ## How to add Failsafe to your server
 Step 1: Use this site to get the link: https://failsafebot.wixsite.com/failsafe
