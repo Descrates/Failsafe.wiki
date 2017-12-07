@@ -7,6 +7,7 @@
 
 ## About the Developers
 *Descrates*
+
 I'm 16, I live in San Diego, CA., but I spend all my time on computers. I like to play Destiny 1, but Destiny 2 is terrible. I really don't know what else to put here so I'm just gonna link my stuff, probably better bio's there.
 [Twitch](https://www.twitch.tv/Descrates_)
 [Twitter](https://twitter.com/Descrates_)
