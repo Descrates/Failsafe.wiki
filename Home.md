@@ -17,6 +17,15 @@ I'm 16, I live in San Diego, CA., but I spend all my time on computers. I like t
 
 *M4V3R1C8*
 
+## Refrences 
+
+- [**Node.js (LTS)**](https://nodejs.org/en/)
+
+- [**Git**](https://git-scm.com/)
+
+- [**Visual Studio Code**](https://code.visualstudio.com/)
+
+- [**Microsoft Visual Studio**](https://www.visualstudio.com/)
 
 ## How to add Failsafe to your server
 Step 1: Use this site to get the link: https://failsafebot.wixsite.com/failsafe
