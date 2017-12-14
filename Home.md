@@ -1,5 +1,5 @@
 
-# Failsafe
+# Failsafe <a href="https://discord.gg/zr5SJWk"><img src="https://discordapp.com/api/guilds/180125976850726914/embed.png" alt="irrelevant-server.js" /></a>
 ![destiny2_failsafe-closeup_feature](https://user-images.githubusercontent.com/22828501/33688211-79ed4e6a-da8f-11e7-9351-e1030fdd9808.jpg)
 *Descrates -* The idea of Failsafe was first conceived in October of 2017. I asked M4V3R1C8 if he'd be willing to make a Discord bot exclusively for the server I was moderating. He said yes and has been programming it ever since. Although, after about 2 months ago, we decided to part from that server and peruse Failsafe as a public app, for everyone to use. 
 
